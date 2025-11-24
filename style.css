@@ -1,0 +1,117 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial;
+}
+
+body {
+  background: #020617;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.music-app {
+  display: flex;
+  gap: 20px;
+  padding: 20px;
+  background: #0f172a;
+  border-radius: 20px;
+  box-shadow: 0 0 40px #38bdf8;
+}
+
+.Now-playing {
+  width: 300px;
+  text-align: center;
+}
+
+#cover {
+  width: 100%;
+  border-radius: 15px;
+  box-shadow: 0 0 20px #0ea5e9;
+}
+
+h2 {
+  color: white;
+  margin: 10px 0 4px;
+}
+
+p {
+  color: #94a3b8;
+  margin-bottom: 15px;
+}
+
+.progress-container {
+  background: #1e293b;
+  height: 8px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+#progress {
+  width: 0;
+  height: 100%;
+  background: #38bdf8;
+  border-radius: 5px;
+}
+
+.time {
+  color: #cbd5e1;
+  font-size: 12px;
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 10px;
+}
+
+.controls button {
+  border: none;
+  padding: 10px 16px;
+  margin: 10px;
+  border-radius: 50%;
+  cursor: pointer;
+  background: #0ea5e9;
+  color: white;
+  box-shadow: 0 0 15px #0ea5e9;
+}
+
+.controls button:hover {
+  transform: scale(1.15);
+  background: #38bdf8;
+}
+
+.volume {
+  display: flex;
+  gap: 10px;
+  color: white;
+  align-items: center;
+}
+
+.playlist {
+  width: 220px;
+  background: #020617;
+  border-radius: 15px;
+  padding: 10px;
+  overflow-y: auto;
+}
+
+.song {
+  padding: 10px;
+  border-radius: 10px;
+  color: #94a3b8;
+  margin-bottom: 5px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.song:hover {
+  background: #1e293b;
+  color: white;
+}
+
+.active {
+  background: #0ea5e9;
+  color: white;
+  box-shadow: 0 0 10px #38bdf8;
+}
